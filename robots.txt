@@ -1,8 +1,8 @@
-# START YOAST BLOCK
+# START BLOCK
 # ---------------------------
 User-agent: *
 Disallow:
 
 Sitemap: https://estatico.netlify.app/sitemap_index.xml
 # ---------------------------
-# END YOAST BLOCK
+# END BLOCK
